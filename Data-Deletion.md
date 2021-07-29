@@ -1,0 +1,1 @@
+For any personal data to be deleted, please send an email to brett.kieran@hotmail.com and all data will be deleted in a timely manner
