@@ -7,6 +7,7 @@ For the first week of this first sprint we wanted to create the bones of the sit
 This week I am focusing on adding the firebase services to the project. This will allows us to store any data on the Database and also to use Firebase hosting which will let us really easily deploy any new updates. I am next going to try and focus on setting up a facebook developer account so that I can use OAuth with Facebook & Firebase, and the same steps for Twitter creating a Developer account.
 
 ## Deegan:
+For this sprint I am working on creating a landing page for our application and creating a footer. This will allow us to have a base to work from if we need to add content to our website. By the end of the sprint, we should have a solid foundation for our project.
 
 # Meeting 2:
 
