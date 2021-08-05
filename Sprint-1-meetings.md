@@ -17,3 +17,4 @@ Now that we are at the end we are planning for the next sprint and just finishin
 Kieran:
 
 Deegan:
+I believe that this sprint went well. We have completed all of our assigned tickets and are ready to proceed with the next sprints tasks. For this sprint I created a landing page which is the first thing that the user will see. I also created a footer which can be seen on the bottom of every page of the application. Next sprint I am going to be making the CRUD for stores. This will allow the user to create, show, update and delete the store they have created.
