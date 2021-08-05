@@ -12,6 +12,7 @@ For this sprint I am working on creating a landing page for our application and 
 # Meeting 2:
 
 Patrick:
+Now that we are at the end we are planning for the next sprint and just finishing off some work. Everything I was assigned to is finished and merged to the main branch. For this sprint as a group we set out to make the base skeleton of the site and I believe we have achieved that. In the next session I am going to be working on a login component. So instead of loading up a page for a user to login to a component will pop up the the side and be easy for a user to use and will mean we don't need to open up a separate page which would take more time. 
 
 Kieran:
 
