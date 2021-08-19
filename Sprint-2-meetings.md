@@ -10,6 +10,7 @@ Deegan:
 Meeting 2:
 
 Patrick:
+Following out last meeting i have learnt how to make the pop up work however when testing the code the site is crashing. I have been looking into why this might be doing that and have not been able to find anything that works. No error is coming up it just crashes so is hard to know why it is doing that. I may have to talk to a lecturer about why this is happening as i am getting quite stuck.
 
 Kieran:
 
