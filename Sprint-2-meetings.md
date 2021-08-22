@@ -12,6 +12,6 @@ Meeting 2:
 Patrick:
 Following out last meeting i have learnt how to make the pop up work however when testing the code the site is crashing. I have been looking into why this might be doing that and have not been able to find anything that works. No error is coming up it just crashes so is hard to know why it is doing that. I may have to talk to a lecturer about why this is happening as i am getting quite stuck.
 
-Kieran:
+Kieran: Unfortunately, any of the libraries I have found that use a scrolling rig require that the entire website as a whole utilizes the library. Meaning that we would possibly have to restart the entire project just to do some scrolling animations. I did find a really nice scroll rig library, (@14islands/r3f-scroll-rig), that I have been able to get very partially working on a single page. It seems that it will work if on a component, so we can make just 1 page have animations if we want. The library is still quite difficult to use, since it was built by a web design company for in house use, and there isnt extensive documentation
 
 Deegan:
