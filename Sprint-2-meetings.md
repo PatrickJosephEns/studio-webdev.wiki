@@ -5,7 +5,7 @@ For this first week i have been working on having the login-component working. S
 
 Kieran: For the first half of this sprint, I've gotten a 3d Model displaying on the homepage that implements React-Three-Spring Interpolation to animate the model between the positions ive chosen. I am trying to research and find some more advanced libraries that will allow me to create really nice scrolling animations. I am currently looking into trying to create a React-Three-Fiber scrolling rig, that doesn't use absolute positioning, so I can use it within a component
 
-Deegan:
+Deegan: For this week I have worked on the CRUD aspect of the application. I have implemented the create and read functionality for creating a store. This will allow users to be able to create a store for which they will be able to display/sell items on in the future. For the rest of the sprint I will be implementing the update and delete for the stores. 
 
 Meeting 2:
 
