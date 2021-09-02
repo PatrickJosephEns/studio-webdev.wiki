@@ -1,7 +1,7 @@
 Meeting 1:
 
 Patrick:
-This sprint I have two tickets to work on. Making a login pop out and creating cards to display items in. I was
+This sprint I have two tickets to work on. Making a login pop out and creating cards to display items in. I was working on the popout last sprint and thought i had a way that would work. However i got stuck with an error and this week have been trying a new way around this problem that using material ui that looks like it will work well for our site. I am hoping to have this done this week and move onto creating a template cards page so that we can display items. I need to get this done as kieran is working on the item CRUD so we will need somewhere to actually display them. 
 
 Kieran:
 
@@ -10,6 +10,7 @@ Deegan:
 Meeting 2:
 
 Patrick:
+Last week i was able to get the popout working using material UI. After talking with our lecturer he noticed a error regarding the popout where it wouldn't close after signing in and i also fixed that. This branch has been merged with master and am now working on the cards ticket. I have created flexible cards before so will definitely be bale to have this done by the end of this sprint.
 
 Kieran:
 
