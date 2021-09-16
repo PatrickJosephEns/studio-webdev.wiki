@@ -10,6 +10,7 @@ Deegan:
 Meeting 2:
 
 Patrick:
+Now at the end of sprint 4 I have got the cards working and showing on the live version. The item data from the items in the database that Kieran made can now show up on the cards as well. Next sprint we are all going to focus more on the 3d aspect of our site and get some 3d items showing in the cards.
 
 Kieran:
 
