@@ -3,7 +3,10 @@ Meeting 1:
 Patrick:
 This week I have been working on items pop up and have been struggling to work around the current items code to make this happen. 
 
-Kieran: This week I have added a 3D model to the homescreen which features a keyboard and the abillity to pop it out and than zoom in/pan in on the model. I added tool tips around buttons or actions that might not be too obvious (the 3d phone on the home screen, accordions, popouts). I added divs to the home screen with some filler text to give some content. I have also been trying to work on styling the home screen
+Kieran: 
+- added a 3D model to the homescreen which features a keyboard and the abillity to pop it out and than zoom in/pan in on the model. 
+- added tool tips around buttons or actions that might not be too obvious (the 3d phone on the home screen, accordions, popouts). 
+- added divs to the home screen with some filler text to give some content.
 
 Deegan:
 
@@ -12,7 +15,8 @@ Meeting 2:
 Patrick:
 Working with Kieran we have managed to get the pop-outs working and can now upload item file and be able to view them. As we only have a few weeks left I want to get some styling and frontend looking nicer so that when we are showing our work at showcase it looks good. I will create some tickets and assign myself to work on for the next sprint.
 
-Kieran: Me and Patrick were able to get the pop-outs working on the item cards by using MUI.
+Kieran: 
+- Me and Patrick were able to get the pop-outs working on the item cards by using MUI.
 - Using Deegans Upload File from earlier on, I will modify it so that a user can upload a file and make that file associated with the item. I have begun working on making this work and a user can currently upload an image but it is not fully displaying. I will make images display on the popouts. 
 - Within each popout I need to than display the items content, and also a 3D model. If the user has uploaded a 3d model, it will display it in 3d. If they have not, it will display them as normal images. 
 I will also continue working on styling the home page, and trying to add more content to it. 
