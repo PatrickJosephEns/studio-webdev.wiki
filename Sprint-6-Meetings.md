@@ -12,6 +12,12 @@ Meeting 2:
 Patrick:
 Working with Kieran we have managed to get the pop-outs working and can now upload item file and be able to view them. As we only have a few weeks left I want to get some styling and frontend looking nicer so that when we are showing our work at showcase it looks good. I will create some tickets and assign myself to work on for the next sprint.
 
-Kieran: Me and Patrick were able to get the pop-outs working on the item cards by using MUI. Using Deegans Upload File from earlier on, I will modify it so that a user can upload a file and make that file associated with the item. I have begun working on making this work and a user can currently upload an image but it is not fully displaying. I will make images display on the models. Within each popout I need to than display the items content, and also a 3D model. If the user has uploaded a 3d model, it will display it in 3d. If they have not, it will display them as normal images. I will also continue working on styling the home page, and trying to add more content to it. I will also need to spend some time downloading images and than creating shops on the website so the website isnt blank
+Kieran: Me and Patrick were able to get the pop-outs working on the item cards by using MUI.
+- Using Deegans Upload File from earlier on, I will modify it so that a user can upload a file and make that file associated with the item. I have begun working on making this work and a user can currently upload an image but it is not fully displaying. I will make images display on the popouts. 
+- Within each popout I need to than display the items content, and also a 3D model. If the user has uploaded a 3d model, it will display it in 3d. If they have not, it will display them as normal images. 
+I will also continue working on styling the home page, and trying to add more content to it. 
+- spent some time downloading images and than creating shops on the website. 
+- created a unique "modern" background to be used across the mall website to break up the white space. 
+- added a view counter on the home screen that increments each time a user visits the site
 
 Deegan:
