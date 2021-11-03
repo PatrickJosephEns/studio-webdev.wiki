@@ -23,5 +23,10 @@ I will also continue working on styling the home page, and trying to add more co
 - spent some time downloading images and than creating shops on the website. 
 - created a unique "modern" background to be used across the mall website to break up the white space. 
 - added a view counter on the home screen that increments each time a user visits the site
+- Gave the user the ability to upload multiple files per item on there store
+- Made the upload files component only allow specific files
+- Added a delete button to each item so the owner can delete a singular item (with confirmation)
+- Logic is set up to decide whether to show a GLTF or a PNG for each card. Images are showing in the popouts
+- Need to make a new File Upload component for the 3D Models so it can upload all necessary for a 3D Model
 
 Deegan:
