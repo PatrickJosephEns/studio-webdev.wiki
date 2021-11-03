@@ -21,7 +21,8 @@ Kieran:
 - Within each popout I need to than display the items content, and also a 3D model. If the user has uploaded a 3d model, it will display it in 3d. If they have not, it will display them as normal images. 
 I will also continue working on styling the home page, and trying to add more content to it. 
 - spent some time downloading images and than creating shops on the website. 
-- created a unique "modern" background to be used across the mall website to break up the white space. 
+- created a unique "modern" background to be used across the mall website to break up the white space.
+- Added white space to the Accordion Stores on the home screen to improve the look 
 - added a view counter on the home screen that increments each time a user visits the site
 - Gave the user the ability to upload multiple files per item on there store
 - Made the upload files component only allow specific files
