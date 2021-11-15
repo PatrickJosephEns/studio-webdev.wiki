@@ -14,4 +14,4 @@ Now at the end of sprint 4 I have got the cards working and showing on the live 
 
 Kieran: items can be created for now, still need to implement deletion and updating for the items. Nearly every component has been turned into a newer version featuring MUI components which have cut down the sizes drastically, makes the code easier to read, and making new features quite easy with all the building blocks that MUI gives
 
-Deegan:
+Deegan: The profile is mostly finished but is not that appealing to the user. In the next sprint I will need to continue with this to make it efficient and not confusing to the user.
