@@ -32,5 +32,6 @@ I will also continue working on styling the home page, and trying to add more co
 - Have made sure the user can only upload Images and 3D Models
 - Implemented basic Authentication checks on the Database using Database Rules
 - Did a lot of work to do with ticket management on github to help the team stay on task and do as many tasks as possible
+- Fixed delete button showing on all stores (Added check that the store is owned by the current user)
 
 Deegan:
