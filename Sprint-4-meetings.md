@@ -5,7 +5,7 @@ This week I have created a card component and some temporary card templates with
 
 Kieran: This week I have a main focus of bringing every component so far upto date with our code standards/library usage. I want to ensure minimal usage of Bootstrap (although it is still fine to use), and try to use Material UI components which makes the code a lot less messy. I will also continue to work on the crud for the stores, and begin working on the CRUD for the items for each store so they can be displayed
 
-Deegan:
+Deegan: This week I have been mostly working on the profile page, making it a useful feature for the user to be able to see their details and create/edit a bio and status which other people could see in the future
 
 Meeting 2:
 
