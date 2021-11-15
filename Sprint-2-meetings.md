@@ -14,4 +14,4 @@ Following out last meeting i have learnt how to make the pop up work however whe
 
 Kieran: Unfortunately, any of the libraries I have found that use a scrolling rig require that the entire website as a whole utilizes the library. Meaning that we would possibly have to restart the entire project just to do some scrolling animations. I did find a really nice scroll rig library, (@14islands/r3f-scroll-rig), that I have been able to get very partially working on a single page. It seems that it will work if on a component, so we can make just 1 page have animations if we want. The library is still quite difficult to use, since it was built by a web design company for in house use, and there isnt extensive documentation
 
-Deegan:
+Deegan: Since last week, I have implemented the update and delete for the stores. The user is now able to access their stores easily.
