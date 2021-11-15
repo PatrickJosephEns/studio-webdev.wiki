@@ -5,7 +5,7 @@ This sprint so far I have have fixed up a bit of my last code and am now working
 
 Kieran: My ticket is to get 3D models displaying on the item cards as well as make the site more visually pleasing, and fix a couple database bugs that have come up in the past couple days. Ghost database items is the hard one that I need to fix soon so the database can also remain somewhat user friendly
 
-Deegan:
+Deegan: This sprint I have been working on the styling of the profile page. You are able to see your profile picture which is being taken from your google account when you sign in. 
 
 Meeting 2:
 
@@ -14,4 +14,4 @@ I have added a default image so that we have something displaying in the cards a
 
 Kieran: All known bugs on the website are dealt with and the website appears a lot better
 
-Deegan:
+Deegan: The profile is looking good, but may need some adjustments next sprint if new features get added.
