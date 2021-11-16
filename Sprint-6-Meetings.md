@@ -33,5 +33,7 @@ I will also continue working on styling the home page, and trying to add more co
 - Implemented basic Authentication checks on the Database using Database Rules
 - Did a lot of work to do with ticket management on github to help the team stay on task and do as many tasks as possible
 - Fixed delete button showing on all stores (Added check that the store is owned by the current user)
+- Built and Deployed latest version to Hosting
+- Deleted all of the stores I made so we can see how barren the website is
 
 Deegan:
